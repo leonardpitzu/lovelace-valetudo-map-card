@@ -28,7 +28,7 @@
     "@rollup/plugin-typescript": "^12.3.0",
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/pako": "^2.0.4",
-    "custom-card-helpers": "^2.0.0",
+    "custom-card-helpers": "^2.2.1",
     "eslint": "^10.8.0",
     "globals": "^17.8.0",
     "home-assistant-js-websocket": "^9.6.0",
