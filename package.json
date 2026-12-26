@@ -29,7 +29,7 @@
     "@stylistic/eslint-plugin": "^5.10.0",
     "@types/pako": "^2.0.4",
     "custom-card-helpers": "^2.0.0",
-    "eslint": "^10.8.0",
+    "eslint": "^10.17.0",
     "globals": "^17.8.0",
     "home-assistant-js-websocket": "^9.6.0",
     "pako": "^3.0.1",
